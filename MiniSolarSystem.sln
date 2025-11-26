@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MiniSolarSystem", "MiniSolarSystem.vcxproj", "{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Debug|x64.ActiveCfg = Debug|x64
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Debug|x64.Build.0 = Debug|x64
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Debug|x86.ActiveCfg = Debug|Win32
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Debug|x86.Build.0 = Debug|Win32
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Release|x64.ActiveCfg = Release|x64
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Release|x64.Build.0 = Release|x64
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Release|x86.ActiveCfg = Release|Win32
+		{63044AB0-71C9-4E8E-BD1D-E81954B3C74F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D68633BE-5C2F-4181-8717-0878D1B76594}
+	EndGlobalSection
+EndGlobal
